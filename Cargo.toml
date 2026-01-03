@@ -1,0 +1,25 @@
+[package]
+name = "word_games"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+actix-web = "4.8.0"
+chrono = "0.4.38"
+html-escape = "0.2.13"
+lazy_static = "1.5.0"
+palette = "0.7.6"
+r2d2 = "0.8.10"
+r2d2_sqlite = "0.32.0"
+rand = "0.8.5"
+regex = "1.10.6"
+reqwest = { version = "0.12.5", features = ["blocking"] }
+rusqlite = { version = "0.38", features = ["bundled"] }
+schemars = "0.8.21"
+serde = { version = "1.0.203", features = ["derive"] }
+serde_json = "1.0.117"
+thiserror = "1.0.61"
+uuid = {version = "1.8.0", features=["v4", "fast-rng"]}
+
+[dev-dependencies]
+tokio = {version = "1.39.3", features=["macros"]}
